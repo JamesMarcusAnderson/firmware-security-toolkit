@@ -1,3 +1,6 @@
+[![CI](https://github.com/JamesMarcusAnderson/firmware-security-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/JamesMarcusAnderson/firmware-security-toolkit/actions/workflows/ci.yml)
+[![Release](https://github.com/JamesMarcusAnderson/firmware-security-toolkit/actions/workflows/release.yml/badge.svg)](https://github.com/JamesMarcusAnderson/firmware-security-toolkit/actions/workflows/release.yml)
+
 # FirmwareScope — firmware security analysis
 
 Renamed from fwtool on 2026-11-24.
