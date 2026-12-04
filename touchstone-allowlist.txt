@@ -1,0 +1,5 @@
+# Touchstone allowlist: interface names the code must speak, with reasons.
+# One entry per line: the name, then the reason it must stay. Entries
+# without a reason are ignored.
+openssl OpenSSL is a real third-party library the scanner fingerprints; the tests verify CPE and PURL generation for it under its real name.
+zlib zlib is a real third-party library the scanner fingerprints; the tests verify versionless-component handling for it under its real name.
