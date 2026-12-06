@@ -14,7 +14,7 @@ firmwarescope router-firmware.bin --all --html report.html --sbom-cyclonedx sbom
 ```
 
 No Python needed for the download: the Linux release is a one-file
-executable. Windows and macOS binaries ship with the first release.
+executable. Windows and macOS binaries are in the v1.0.0 release.
 From source, the tool is standard-library-only Python 3.11+ —
 nothing to install.
 
@@ -164,10 +164,9 @@ Buy the tool (one-time purchase, all three platforms) at the FirmwareScope produ
 from [the releases page](https://github.com/JamesMarcusAnderson/firmware-security-toolkit/releases), and run it. Nothing else to install.
 
 - Linux x86-64: `firmwarescope-1.0.0-linux-x86_64` (available now)
-- Windows x86-64: `firmwarescope-1.0.0-windows-x86_64.exe` (ships with the
-  first release)
-- macOS Apple Silicon: `firmwarescope-1.0.0-macos-arm64` (ships with the
-  first release; Intel Macs: run from source below.)
+- Windows x86-64: `firmwarescope-1.0.0-windows-x86_64.exe` (available now)
+- macOS Apple Silicon: `firmwarescope-1.0.0-macos-arm64` (available now;
+  Intel Macs: run from source below.)
 
 **From source:** Python 3.11+ and nothing else.
 
